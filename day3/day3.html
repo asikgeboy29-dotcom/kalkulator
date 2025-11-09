@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="day3.css">
+</head>
+<body>
+<div class="calculator">
+    <input type="text" id="display" disabled>
+    <div class="saiful">
+        <button class="clear()" onclick="bersih()">C</button>
+        <button class="hapus()" onclick="hapus()">del</button>
+        <button onclick="ncut('%')">%</button>
+        <button onclick="ncut('/')">/</button>
+        <button onclick="ncut('7')">7</button>
+        <button onclick="ncut('8')">8</button>
+        <button onclick="ncut('9')">9</button>
+        <button onclick="ncut('*')">x</button>
+        <button onclick="ncut('4')">4</button>
+        <button onclick="ncut('5')">5</button>
+        <button onclick="ncut('6')">6</button>
+        <button onclick="mbah('+')" class="tambah">+</button>
+        <button onclick="ncut('1')">1</button>
+        <button onclick="ncut('2')">2</button>
+        <button onclick="ncut('3')">3</button>
+        <button onclick="ncut('-')">-</button>
+        <button onclick="ncut('.')">.</button>
+        <button onclick="ncut('0')">0</button>
+        <button  onclick="hasil('=')" style="grid-column: span 2">=</button>
+    </div>
+</div>
+
+    
+    <script src="day3.js"></script>
+</body>
+</html>
